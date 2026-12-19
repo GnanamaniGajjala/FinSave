@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Telugu", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Telugu", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #F6F9F7;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EEF4F0;
+  --color-border-hairline: #DCE6DF;
+  --color-ink: #11221A;
+  --color-ink-muted: #4C6156;
+  --color-ink-subtle: #6A7E73;
+  --color-brand: #0E7A4B;
+  --color-brand-hover: #0A633C;
+  --color-brand-soft: #E8F5EE;
+  --color-brand-dark: #0B4F32;
+  --color-amber-text: #92400E;
+  --color-amber-soft: #FEF3C7;
+  --color-rose-text: #991B1B;
+  --color-rose-soft: #FEE2E2;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0E7A4B;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
